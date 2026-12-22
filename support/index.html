@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uninterrupted Support</title>
+  <meta name="description" content="Help with Uninterrupted, a meditation app for iPhone and Apple Watch.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f8f1ff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0820" media="(prefers-color-scheme: dark)">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <style>
+    /* The home page's sky and colors (see ../index.html): dawn in light mode, dusk in dark mode. */
+    :root {
+      --sky: linear-gradient(#f8f1ff 0%, #fbeaf6 42%, #ffe8da 78%, #fff4ea 100%);
+      --glow-core: rgb(255 150 60 / 0.65);
+      --glow-halo: rgb(255 115 75 / 0.35);
+      --glow-edge: rgb(255 115 75 / 0);
+      --text: #2e3a3f;
+      --muted: #5f6366;
+      --logo: #4a2a7a;
+      --accent: #6b3fa0;
+      --rule: rgb(107 63 160 / 0.14);
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --sky: linear-gradient(#0b0820 0%, #24174f 34%, #4a2a82 62%, #8a3e8e 84%, #c45d8c 100%);
+        --glow-core: rgb(255 196 150 / 0.75);
+        --glow-halo: rgb(255 140 140 / 0.35);
+        --glow-edge: rgb(255 140 140 / 0);
+        --text: #ffffff;
+        --muted: rgb(255 255 255 / 0.72);
+        --logo: #ffffff;
+        --accent: #ffb9c8;
+        --rule: rgb(255 255 255 / 0.16);
+        color-scheme: dark;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f8f1ff;
+      color: var(--text);
+      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) { body { background: #0b0820; } }
+    /* A fixed layer rather than background-attachment: fixed, which iOS Safari ignores. */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(circle 650px at 50% calc(100% + 184px),
+          var(--glow-core) 0, var(--glow-halo) 260px, var(--glow-edge) 455px),
+        var(--sky);
+    }
+    main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
+    h1, h2 { font-family: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, sans-serif; color: var(--logo); }
+    h1 { font-size: 2rem; font-weight: 600; margin: 0 0 20px; }
+    h2 { font-size: 1.15rem; font-weight: 700; margin: 36px 0 8px; }
+    p, li { margin: 0 0 12px; }
+    ul { padding-left: 1.2em; }
+    .summary { border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; }
+    a { color: var(--accent); }
+    footer { margin-top: 56px; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Uninterrupted Support</h1>
+
+    <p class="summary">Questions or problems: email
+      <a href="mailto:corbin@uninterruptedmeditation.com">corbin@uninterruptedmeditation.com</a>.
+      Please say which iPhone or Apple Watch you have, and the version at the bottom of Settings.</p>
+
+    <h2>What you need</h2>
+    <p>An iPhone with iOS 26 or later. The Apple Watch app is optional and needs watchOS 26 or later.</p>
+
+    <h2>How do I pause or end a session?</h2>
+    <p>Tap the time to pause, and tap it again to go on. Tap the big round button to end the session.</p>
+
+    <h2>Why wasn’t my session saved?</h2>
+    <ul>
+      <li>Sessions under a minute aren’t saved.</li>
+      <li>If the watch says “Not saved”, Apple Health didn’t take the session. Check that the app is
+        allowed to save workouts (see below).</li>
+    </ul>
+
+    <h2>How do I connect Apple Health?</h2>
+    <p>The app asks at your first session. To change your answer later, open the Health app, tap your
+      picture, then <strong>Apps › Uninterrupted</strong>, and turn on Workouts and Heart Rate.</p>
+    <p>The iPhone app also works without Apple Health: it keeps your sessions on the iPhone. The watch
+      app keeps sessions only in Apple Health.</p>
+
+    <h2>Where is my heart rate?</h2>
+    <p>Heart rate is recorded only in sessions you begin on Apple Watch. You see it on the watch during
+      the session, and with the workout in Apple Health afterwards.</p>
+
+    <h2>How do I delete a session?</h2>
+    <p>Delete its Mind and Body workout in the Health app.</p>
+
+    <footer><a href="../">Uninterrupted</a> · Corbin Hesse · <a href="../privacy/">Privacy policy</a></footer>
+  </main>
+</body>
+</html>

@@ -8,6 +8,7 @@ The public website for Uninterrupted, a meditation app for iPhone and Apple Watc
 |---|---|---|
 | `/` | `index.html` | What the app is |
 | `/privacy/` | `privacy/index.html` | The privacy policy, linked from the app's Settings and from App Store Connect |
+| `/support/` | `support/index.html` | Help and a contact address, for App Store Connect's Support URL |
 | `/beta/` | `beta/index.html` | How friends and family join the TestFlight beta (not linked from the other pages) |
 | `/changelog/` | `changelog/index.html` | What changed in each TestFlight build, one card per build (not linked from the other pages) |
 
