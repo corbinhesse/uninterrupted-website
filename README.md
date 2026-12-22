@@ -36,7 +36,3 @@ The domain is registered with Squarespace. Its DNS points at GitHub Pages:
 | `@` | A | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` |
 | `@` | AAAA | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
 | `www` | CNAME | `corbinhesse.github.io` |
-
-## History
-
-The privacy policy and the beta page used to live in [`uninterrupted-privacy`](https://github.com/corbinhesse/uninterrupted-privacy), published at <https://corbinhesse.github.io/uninterrupted-privacy/>. This repo replaces it.

@@ -43,16 +43,6 @@ Pushing to `main` publishes the site (GitHub Pages, deploy from a branch, `main`
 
 Because `main` is the live site, make changes on a branch and merge them with a pull request. When a session's first change request comes in, create the branch from an up-to-date `main` before editing anything: `git switch main && git pull --ff-only origin main && git switch -c <short-descriptive-name>`. Never commit to `main` directly. If there are uncommitted changes, carry them onto the new branch rather than discarding them.
 
-## Moving from uninterrupted-privacy
-
-This repo replaces `corbinhesse/uninterrupted-privacy` (<https://corbinhesse.github.io/uninterrupted-privacy/>), which will be deleted. Until that's done, these still point at the old site and need moving to `https://uninterruptedmeditation.com/privacy/` (and `/beta/`):
-
-- the privacy policy link at the bottom of the app's Settings, and the "Privacy policy" section of the app's `README.md`
-- the Privacy Policy URL in App Store Connect
-- the beta link already sent to testers
-
-Delete this section once the old repo is gone.
-
 ## Shell & Environment
 
 - The user's shell is fish, but the Bash tool runs **zsh**. Quote globs (`'*.html'`) and write commands in POSIX/zsh syntax, not fish syntax.
