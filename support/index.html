@@ -6,19 +6,19 @@
   <title>Uninterrupted Support</title>
   <meta name="description" content="Help with Uninterrupted, a meditation app for iPhone and Apple Watch.">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f8f1ff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b0820" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#b9d4fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#090f2d" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="icon" type="image/png" href="../favicon.png">
   <style>
     /* The home page's sky and colors (see ../index.html): dawn in light mode, dusk in dark mode. */
     :root {
-      --sky: linear-gradient(#f8f1ff 0%, #fbeaf6 42%, #ffe8da 78%, #fff4ea 100%);
-      --glow-core: rgb(255 150 60 / 0.65);
-      --glow-halo: rgb(255 115 75 / 0.35);
-      --glow-edge: rgb(255 115 75 / 0);
+      --sky: linear-gradient(#b9d4fa 0%, #d7e2fb 25%, #e9e2f5 44%, #f8dce3 59%, #ffd4c6 72%, #ffc89f 86%, #ffd18b 100%);
+      --sun: radial-gradient(110% 27.5% at 50% 104%,
+        rgb(255 247 218 / 0.96) 0%, rgb(255 235 184 / 0.82) 20%, rgb(255 217 150 / 0.46) 40%,
+        rgb(255 198 129 / 0.19) 60%, rgb(255 182 120 / 0.05) 80%, rgb(255 176 120 / 0) 100%);
       --text: #2e3a3f;
-      --muted: #5f6366;
+      --muted: #53575a;
       --logo: #4a2a7a;
       --accent: #6b3fa0;
       --rule: rgb(107 63 160 / 0.14);
@@ -26,10 +26,10 @@
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --sky: linear-gradient(#0b0820 0%, #24174f 34%, #4a2a82 62%, #8a3e8e 84%, #c45d8c 100%);
-        --glow-core: rgb(255 196 150 / 0.75);
-        --glow-halo: rgb(255 140 140 / 0.35);
-        --glow-edge: rgb(255 140 140 / 0);
+        --sky: linear-gradient(#090f2d 0%, #161b4a 31%, #2e285d 51%, #553568 66%, #894264 78%, #b54e52 87%, #d2603f 94%, #e67d42 100%);
+        --sun: radial-gradient(110% 22% at 50% 105%,
+          rgb(255 222 146) 0%, rgb(255 208 124 / 0.82) 20%, rgb(255 160 76 / 0.3) 40%,
+          rgb(247 122 63 / 0.11) 60%, rgb(238 98 60 / 0.03) 80%, rgb(232 84 62 / 0) 100%);
         --text: #ffffff;
         --muted: rgb(255 255 255 / 0.72);
         --logo: #ffffff;
@@ -41,21 +41,18 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      background: #f8f1ff;
+      background: #b9d4fa;
       color: var(--text);
       font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
     }
-    @media (prefers-color-scheme: dark) { body { background: #0b0820; } }
+    @media (prefers-color-scheme: dark) { body { background: #090f2d; } }
     /* A fixed layer rather than background-attachment: fixed, which iOS Safari ignores. */
     body::before {
       content: "";
       position: fixed;
       inset: 0;
       z-index: -1;
-      background:
-        radial-gradient(circle 650px at 50% calc(100% + 184px),
-          var(--glow-core) 0, var(--glow-halo) 260px, var(--glow-edge) 455px),
-        var(--sky);
+      background: var(--sun), var(--sky);
     }
     main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
     h1, h2 { font-family: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, sans-serif; color: var(--logo); }
@@ -66,6 +63,8 @@
     .summary { border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; }
     a { color: var(--accent); }
     footer { margin-top: 56px; color: var(--muted); font-size: 0.9rem; }
+    /* White on the sunset's orange, where the pink accent is hard to read. */
+    @media (prefers-color-scheme: dark) { footer, footer a { color: #ffffff; } }
   </style>
 </head>
 <body>
